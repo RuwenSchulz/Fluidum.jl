@@ -102,7 +102,12 @@ include("Matrix/1d_viscous_cilindrical.jl")
 include("Matrix/2d_viscous.jl")
 include("Matrix/2d_viscous_fugacity.jl")
 
+include("Matrix/1d_viscous_HQ_cilindrical_BG.jl")
+include("Matrix/1d_viscous_HQ_cilindrical_BG_m2.jl")
+
 include("wraps2.jl")
+
+include("attractor/attractor.jl")   # this branch only: see src/attractor/README.md
 
  
 export detector_dict
@@ -285,6 +290,9 @@ export IdealQCD, FluiduMEoS, HadronResonaceGas,waleckacondition,LatticeQCD, Hadr
 export SimpleBulkViscosity,SimpleShearViscosity,SimpleDiffusionCoefficient , ZeroViscosity, ZeroBulkViscosity
 export Analytic, Gluing,Thermodynamic, EquationOfState, readresonancelist
 export Heavy_Quark, ConstDiffusion, LinearDiffusion, free_charm, QGPViscosity,ZeroDiffusion
+export HadronResonaceGas_ccbar_grandcanonical, charm_quark_list
+export matrix1d_visc_HQ_BG!, matrix1d_visc_HQ_BG_consistent!, matrix1d_visc_HQ_BG_consistent_m2!
+export HQ_const_BG_init, HQ_const_BG_second_moment_init
 export InverseFuction 
 # type piracy 
 
